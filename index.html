@@ -42,13 +42,11 @@
     <!-- Favicon -->
     <link rel="icon" type="image/png" href="/favicon-32x32.png" />
 
-    <!-- Typography: Bricolage Grotesque (display), IBM Plex Sans (body), JetBrains Mono (labels/tags) -->
-    <link rel="preconnect" href="https://fonts.googleapis.com" />
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link
-      href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,300;12..96,500;12..96,700&amp;family=IBM+Plex+Sans:wght@400;500;600&amp;family=JetBrains+Mono:wght@400;500&amp;display=swap"
-      rel="stylesheet"
-    />
+    <!-- Typography: Bricolage Grotesque (display), IBM Plex Sans (body), JetBrains Mono (labels/tags).
+         Self-hosted: see src/fonts.css. Loaded early so the text appears in the right font. -->
+    <link rel="preload" as="font" type="font/woff2" href="/fonts/bricolage-grotesque.woff2" crossorigin />
+    <link rel="preload" as="font" type="font/woff2" href="/fonts/ibm-plex-sans.woff2" crossorigin />
+    <link rel="preload" as="font" type="font/woff2" href="/fonts/jetbrains-mono.woff2" crossorigin />
 
     <!-- Performance: preload the only above-the-fold image so it paints fast -->
     <link rel="preload" as="image" href="/images/noah-website-pic.jpg" fetchpriority="high" />
@@ -89,6 +87,14 @@
         ]
       }
     </script>
+
+    <!-- Without JavaScript the scroll animations never run, so show all sections right away. -->
+    <noscript>
+      <style>
+        .opacity-0 { opacity: 1 !important; }
+        .translate-y-6 { transform: none !important; }
+      </style>
+    </noscript>
   </head>
   <body>
     <div id="root"></div>
