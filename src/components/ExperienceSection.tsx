@@ -20,48 +20,64 @@ interface Experience {
   current: boolean
 }
 
+// Newest job first. To add a bullet point, add a line of text in quotes to
+// `description`, below the header it belongs to (don't forget the comma).
 const EXPERIENCES: Experience[] = [
+  {
+    company: 'PRODYNA (Schweiz) AG',
+    position: 'IT Consultant / Cloud & DevOps Engineer',
+    location: 'Zurich, Switzerland',
+    period: 'Nov 2026 – Present',
+    current: true,
+    description: [
+      'Consulting on cloud platforms, DevOps and infrastructure as code.',
+
+      { type: 'tag-header', tag: 'Project', title: 'Internal Developer Platform', period: 'Nov 2026 – Dec 2026' },
+      'Worked on an internal developer platform based on GitHub Enterprise and AWS.',
+      // Add more bullet points for this project here.
+    ],
+  },
   {
     company: 'Devoteam Luxembourg',
     position: 'Cloud / DevOps Engineer Consultant',
     location: 'Windhof, Luxembourg',
-    period: 'Sep 2024 – Present',
-    current: true,
+    period: 'Sep 2024 – Oct 2026',
+    current: false,
     description: [
       { type: 'phase-header', label: 'Alternance', period: 'Sep 2024 – Jun 2025' },
       "3 weeks on-site / 1 week university, completed alongside the Master's program.",
       'Co-led a 3-day DevOps workshop mentoring BTS Cloud Computing students on Terraform, Ansible, Kubernetes, with Prometheus and Grafana for monitoring.',
       "Led two 3-hour DevOps sessions at CESI Nancy for 5th-year Master's students, covering DevOps principles, tooling, and practice.",
 
-      { type: 'phase-header', label: 'Full-Time Consultant', period: 'Jul 2025 – Present' },
-      'Delivering cloud infrastructure and DevOps transformations for Luxembourg enterprise clients — Azure architectures, container orchestration, Infrastructure as Code.',
+      { type: 'phase-header', label: 'Full-Time Consultant', period: 'Jul 2025 – Oct 2026' },
+      'Delivered cloud infrastructure and DevOps transformations for Luxembourg enterprise clients — Azure architectures, container orchestration, Infrastructure as Code.',
 
-      { type: 'phase-header', label: 'L3 @ CFL Cloud Native Platform', period: 'Since Mar 2026' },
-      "Embedded daily in CFL's platform team in the client office; handle production change requests across multi-environment infrastructure (test/qual/prod).",
-      'Day-to-day across Azure Firewall, Application Gateway, API Management, Service Bus, and Event Hub, with hands-on AKS, ArgoCD, Grafana, and Helm.',
-      "Part of the platform's monthly on-call rotation.",
+      { type: 'phase-header', label: 'L3 @ CFL Cloud Native Platform', period: 'Mar 2026 – Oct 2026' },
+      "Worked daily in CFL's platform team in the client office; handled production change requests across multi-environment infrastructure (test/qual/prod).",
+      'Worked across Azure Firewall, Application Gateway, API Management, Service Bus, and Event Hub, with hands-on AKS, Argo CD, Grafana, and Helm.',
+      "Took part in the platform's monthly on-call rotation.",
 
-      { type: 'tag-header', tag: 'Project', title: 'CFL GO', period: 'Sep 2024 – Present' },
+      { type: 'tag-header', tag: 'Project', title: 'CFL GO', period: 'Sep 2024 – Oct 2026' },
       "Built CFL's mobile-app platform end to end on Azure — in production since April 2026.",
       'Designed reusable modular Terraform: AKS plus the full hub-and-spoke network (Azure Firewall, Application Gateway, private endpoints, VNet peering).',
-      'Implemented ArgoCD for GitOps-based continuous delivery.',
+      'Implemented Argo CD for GitOps-based continuous delivery.',
       'Built automated CI/CD pipelines with integrated security scanning.',
       'Designed performance-testing infrastructure with NAT Gateway and 20 VMs.',
 
-      { type: 'tag-header', tag: 'Project', title: 'CFL Park & Ride', period: 'Sep 2024 – Present' },
-      'Inherited the production platform Luxembourg commuters use daily; operate it and add features as the product evolves.',
+      { type: 'tag-header', tag: 'Project', title: 'CFL Park & Ride', period: 'Sep 2024 – Oct 2026' },
+      'Inherited the production platform Luxembourg commuters use daily; operated it and added features as the product evolved.',
       'AKS upgrades, Key Vault certificate rotations.',
       'Azure Firewall / UDR and Point-to-Site VPN configuration.',
-      'Monthly client report covering infrastructure changes, security posture (Sentinel, Workbooks), and per-service cost analysis (Azure Cost Analysis).',
+      'Monthly client report covering infrastructure changes, security posture (Microsoft Sentinel, Workbooks), and per-service cost analysis (Microsoft Cost Management).',
 
       { type: 'tag-header', tag: 'Project', title: 'ArcelorMittal', period: 'Jul 2025' },
       "Designed Azure DevOps CI/CD pipelines with branch-based environment detection and private-endpoint backend security for ArcelorMittal's adoption of Terraform IaC.",
 
       { type: 'tag-header', tag: 'Project', title: 'Champ Cargosystems — OpenShift', period: 'Sep 2025' },
-      'Co-led an OpenShift proof of concept on VMware vSphere: AD SSO, NFS storage, ArgoCD, Harbor registry.',
+      'Co-led an OpenShift proof of concept on VMware vSphere: AD SSO, NFS storage, Argo CD, Harbor registry.',
 
-      { type: 'tag-header', tag: 'Partnership', title: 'Veeam', period: 'Ongoing' },
-      "Established and run Devoteam's Veeam technology partnership as main point of contact — license pipeline, Veeam Kasten (Kubernetes backup) promotion to clients.",
+      { type: 'tag-header', tag: 'Partnership', title: 'Veeam', period: 'Until Oct 2026' },
+      "Established and ran Devoteam's Veeam technology partnership as main point of contact — license pipeline, Veeam Kasten (Kubernetes backup) promotion to clients.",
       "Represented Veeam at Devoteam's ForgeAI event (2026).",
     ],
   },

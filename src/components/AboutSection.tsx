@@ -34,7 +34,7 @@ const STRENGTHS = [
   {
     label: 'Platforms',
     description:
-      'Designing and operating Azure / AKS platforms — hub-and-spoke networking, private endpoints, security, GitOps delivery with ArgoCD.',
+      'Designing and operating Azure / AKS platforms — hub-and-spoke networking, private endpoints, security, GitOps delivery with Argo CD.',
   },
   {
     label: 'Automation',
@@ -44,7 +44,7 @@ const STRENGTHS = [
   {
     label: 'Operations',
     description:
-      'Production change management, monthly on-call rotation, security-posture reporting, and per-service cost analysis (FinOps).',
+      'Experience with production change management, on-call rotation, security-posture reporting, and per-service cost analysis (FinOps).',
   },
 ] as const
 
@@ -80,22 +80,26 @@ export function AboutSection() {
         >
           <div className="space-y-5 text-ink/85 text-[15px] md:text-base leading-relaxed">
             <p>
-              As a Devoteam consultant embedded in CFL's Cloud Native Platform team, I built CFL GO
-              — the Luxembourg national railway's mobile-app platform — end to end on Azure, and
-              operate the Park &amp; Ride platform that Luxembourg commuters rely on daily. Day to
-              day across Azure Firewall, Application Gateway, API Management, Service Bus, and
-              Event Hub, with hands-on AKS, ArgoCD, Grafana, and Helm.
+              I'm an IT Consultant / Cloud &amp; DevOps Engineer at PRODYNA in Zurich, consulting
+              on cloud platforms, DevOps and infrastructure as code. My first project here was an
+              internal developer platform based on GitHub Enterprise and AWS.
+            </p>
+            <p>
+              Before that, at Devoteam Luxembourg, I built CFL GO — the Luxembourg national
+              railway's mobile-app platform — end to end on Azure, and operated the Park &amp; Ride
+              platform that Luxembourg commuters use daily. That work covered Azure Firewall,
+              Application Gateway, API Management, Service Bus, and Event Hub, with hands-on AKS,
+              Argo CD, Grafana, and Helm.
             </p>
             <p>
               My focus is reproducible infrastructure: modular Terraform across multi-environment
-              deployments, GitOps delivery with ArgoCD, Kubernetes security policy, and cost-aware
-              operations (FinOps). Part of the platform's monthly on-call rotation.
+              deployments, GitOps delivery with Argo CD, Kubernetes security policy, and cost-aware
+              operations (FinOps).
             </p>
           </div>
 
           <dl className="space-y-6">
-            <ProfileRow label="Location" value="Mersch, Luxembourg" />
-            <ProfileRow label="Availability" value="Open to Switzerland" />
+            <ProfileRow label="Location" value="Zurich, Switzerland" />
             <div>
               <dt className="font-mono text-xs uppercase tracking-wider text-muted mb-2">
                 Languages

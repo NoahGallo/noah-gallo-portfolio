@@ -6,14 +6,14 @@
     <meta name="theme-color" content="#0B0E14" />
 
     <!-- Primary SEO -->
-    <title>Noah Gallo — Cloud & DevOps Engineer</title>
+    <title>Noah Gallo — IT Consultant / Cloud & DevOps Engineer</title>
     <meta
       name="description"
-      content="Noah Gallo — Cloud & DevOps Engineer specializing in Azure, AWS, Kubernetes, and Infrastructure as Code. Luxembourg-based, certified across the Microsoft Azure expert track."
+      content="Noah Gallo — IT Consultant / Cloud & DevOps Engineer specializing in Azure, AWS, Kubernetes, and Infrastructure as Code. Based in Zurich, Switzerland, certified across the Microsoft Azure expert track."
     />
     <meta
       name="keywords"
-      content="Noah Gallo, Cloud Engineer, DevOps Engineer, Azure, AWS, GCP, Kubernetes, Terraform, Luxembourg, Infrastructure as Code, CI/CD"
+      content="Noah Gallo, Cloud Engineer, DevOps Engineer, Azure, AWS, GCP, Kubernetes, Terraform, Zurich, Switzerland, Infrastructure as Code, CI/CD"
     />
     <meta name="author" content="Noah Gallo" />
     <link rel="canonical" href="https://www.noah-gallo.com/" />
@@ -21,10 +21,10 @@
     <!-- Open Graph (LinkedIn, WhatsApp, Slack, Discord, Facebook) -->
     <meta property="og:type" content="website" />
     <meta property="og:url" content="https://www.noah-gallo.com/" />
-    <meta property="og:title" content="Noah Gallo — Cloud & DevOps Engineer" />
+    <meta property="og:title" content="Noah Gallo — IT Consultant / Cloud & DevOps Engineer" />
     <meta
       property="og:description"
-      content="Portfolio of Noah Gallo — Cloud & DevOps Engineer specializing in Azure, AWS, Kubernetes, and Infrastructure as Code."
+      content="Portfolio of Noah Gallo — IT Consultant / Cloud & DevOps Engineer specializing in Azure, AWS, Kubernetes, and Infrastructure as Code."
     />
     <meta property="og:image" content="https://www.noah-gallo.com/images/noah-website-pic.jpg" />
     <meta property="og:image:alt" content="Profile photo of Noah Gallo" />
@@ -32,23 +32,21 @@
 
     <!-- Twitter / X card -->
     <meta name="twitter:card" content="summary_large_image" />
-    <meta name="twitter:title" content="Noah Gallo — Cloud & DevOps Engineer" />
+    <meta name="twitter:title" content="Noah Gallo — IT Consultant / Cloud & DevOps Engineer" />
     <meta
       name="twitter:description"
-      content="Portfolio of Noah Gallo — Cloud & DevOps Engineer specializing in Azure, AWS, Kubernetes, and Infrastructure as Code."
+      content="Portfolio of Noah Gallo — IT Consultant / Cloud & DevOps Engineer specializing in Azure, AWS, Kubernetes, and Infrastructure as Code."
     />
     <meta name="twitter:image" content="https://www.noah-gallo.com/images/noah-website-pic.jpg" />
 
     <!-- Favicon -->
     <link rel="icon" type="image/png" href="/favicon-32x32.png" />
 
-    <!-- Typography: Bricolage Grotesque (display), IBM Plex Sans (body), JetBrains Mono (labels/tags) -->
-    <link rel="preconnect" href="https://fonts.googleapis.com" />
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link
-      href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,300;12..96,500;12..96,700&amp;family=IBM+Plex+Sans:wght@400;500;600&amp;family=JetBrains+Mono:wght@400;500&amp;display=swap"
-      rel="stylesheet"
-    />
+    <!-- Typography: Bricolage Grotesque (display), IBM Plex Sans (body), JetBrains Mono (labels/tags).
+         Self-hosted: see src/fonts.css. Loaded early so the text appears in the right font. -->
+    <link rel="preload" as="font" type="font/woff2" href="/fonts/bricolage-grotesque.woff2" crossorigin />
+    <link rel="preload" as="font" type="font/woff2" href="/fonts/ibm-plex-sans.woff2" crossorigin />
+    <link rel="preload" as="font" type="font/woff2" href="/fonts/jetbrains-mono.woff2" crossorigin />
 
     <!-- Performance: preload the only above-the-fold image so it paints fast -->
     <link rel="preload" as="image" href="/images/noah-website-pic.jpg" fetchpriority="high" />
@@ -60,14 +58,18 @@
         "@context": "https://schema.org",
         "@type": "Person",
         "name": "Noah Gallo",
-        "jobTitle": "Cloud & DevOps Engineer",
+        "jobTitle": "IT Consultant / Cloud & DevOps Engineer",
+        "worksFor": {
+          "@type": "Organization",
+          "name": "PRODYNA (Schweiz) AG"
+        },
         "url": "https://www.noah-gallo.com/",
         "image": "https://www.noah-gallo.com/images/noah-website-pic.jpg",
         "email": "mailto:gallo.noah@gmail.com",
         "address": {
           "@type": "PostalAddress",
-          "addressLocality": "Mersch",
-          "addressCountry": "LU"
+          "addressLocality": "Zurich",
+          "addressCountry": "CH"
         },
         "sameAs": [
           "https://github.com/NoahGallo",
@@ -85,6 +87,14 @@
         ]
       }
     </script>
+
+    <!-- Without JavaScript the scroll animations never run, so show all sections right away. -->
+    <noscript>
+      <style>
+        .opacity-0 { opacity: 1 !important; }
+        .translate-y-6 { transform: none !important; }
+      </style>
+    </noscript>
   </head>
   <body>
     <div id="root"></div>

@@ -1,6 +1,6 @@
 # Noah Gallo Portfolio Website
 
-Welcome to my personal portfolio website showcasing my skills, projects, and professional experience as a Cloud & DevOps Engineer.
+Welcome to my personal portfolio website showcasing my skills, projects, and professional experience as an IT Consultant / Cloud & DevOps Engineer.
 
 🌐 **Live Website:** https://noah-gallo.com/
 
@@ -11,7 +11,8 @@ This website represents my journey as a Cloud & DevOps Engineer, featuring my pr
 ## What You'll Find
 
 **Professional Experience**
-- Current role as DevOps/Cloud Engineer at Devoteam Luxembourg
+- Current role as IT Consultant / Cloud & DevOps Engineer at PRODYNA (Schweiz) AG in Zurich, since November 2026
+- Previous role as Cloud / DevOps Engineer Consultant at Devoteam Luxembourg, September 2024 to October 2026
 - Previous internships at Fujitsu and NTT Luxembourg
 - Workshop leadership and mentoring experience
 
@@ -22,20 +23,24 @@ This website represents my journey as a Cloud & DevOps Engineer, featuring my pr
 
 **Technical Skills**
 - Cloud Platforms: Azure, AWS, Google Cloud Platform
-- DevOps Tools: Terraform, Ansible, Docker, Kubernetes
+- DevOps Tools: Terraform, Ansible, Docker, Kubernetes, GitHub Enterprise
 - Programming: Python, Java, TypeScript, React
 - Monitoring: Prometheus, Grafana, Azure DevOps
 
 **Certifications**
-- Microsoft Azure Expert (AZ-305)
-- Microsoft Azure Fundamentals (AZ-900)
-- Red Hat Certified System Administrator (RHCSA)
-- Cisco CCNA
-- TOEIC English Proficiency
+- Microsoft: DevOps Engineer Expert (AZ-400), Azure Solutions Architect Expert (AZ-305), Azure Administrator Associate (AZ-104), Azure Fundamentals (AZ-900)
+- CNCF: Certified Kubernetes Administrator (CKA), Certified Kubernetes Security Specialist (CKS)
+- Red Hat: Certified Engineer (RHCE), Certified System Administrator (RHCSA)
+- FinOps Foundation: FinOps Certified Engineer, FinOps Certified Practitioner
+- Google Cloud: Associate Cloud Engineer
+- TOEIC Listening & Reading
+
+**Courses**
+- Cisco CCNA 1–4 v7 (course completion, not the CCNA certification)
 
 ## Technical Implementation
 
-Built with modern technologies including React, TypeScript, Azure Functions, and Cosmos DB. Features real-time visitor analytics, responsive design with dark/light mode, and serverless architecture for optimal performance and scalability.
+Built with modern technologies including React, TypeScript, Azure Functions, and Cosmos DB. Features a page-view counter, responsive design with dark/light mode, and serverless architecture for optimal performance and scalability.
 
 ## Connect With Me
 
@@ -45,4 +50,4 @@ Built with modern technologies including React, TypeScript, Azure Functions, and
 
 ---
 
-Thank you for visiting my portfolio! Feel free to explore and connect with me for opportunities or collaboration.
+Thank you for visiting my portfolio! Feel free to explore and connect with me.

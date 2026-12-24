@@ -26,6 +26,7 @@ const SKILL_CATEGORIES: readonly SkillCategory[] = [
       'Git',
       'Azure DevOps',
       'GitHub Actions',
+      'GitHub Enterprise',
       'Grafana',
       'Prometheus',
       'Kubespray',
@@ -34,7 +35,7 @@ const SKILL_CATEGORIES: readonly SkillCategory[] = [
   },
   {
     title: 'Containers & Orchestration',
-    skills: ['Docker', 'Kubernetes', 'OpenShift', 'ArgoCD', 'Istio', 'Cilium', 'Microservices'],
+    skills: ['Docker', 'Kubernetes', 'OpenShift', 'Argo CD', 'Istio', 'Cilium', 'Microservices'],
   },
   {
     title: 'Azure Services',
