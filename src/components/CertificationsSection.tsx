@@ -43,6 +43,7 @@ const VENDOR_GROUPS: Array<{ vendor: string; items: Cert[] }> = [
         image: '/images/certifications/microsoft-certified-expert-badge.svg',
         verifyUrl:
           'https://learn.microsoft.com/api/credentials/share/en-us/NoahGallo-0907/28B525747CAFAF0?sharingId=4F1E05F935934CF2',
+        meta: 'Issued Sep 2024 · Expires Sep 2027',
       },
       {
         title: 'AZ-305',
@@ -52,6 +53,7 @@ const VENDOR_GROUPS: Array<{ vendor: string; items: Cert[] }> = [
         image: '/images/certifications/microsoft-certified-expert-badge.svg',
         verifyUrl:
           'https://learn.microsoft.com/api/credentials/share/en-us/NoahGallo-0907/9B8EFD159360D6F?sharingId=4F1E05F935934CF2',
+        meta: 'Issued May 2024 · Expires May 2027',
       },
       {
         title: 'AZ-104',
@@ -61,6 +63,7 @@ const VENDOR_GROUPS: Array<{ vendor: string; items: Cert[] }> = [
         image: '/images/certifications/microsoft-certified-associate-badge.svg',
         verifyUrl:
           'https://learn.microsoft.com/en-us/users/noahgallo-0907/credentials/441384d079111f73',
+        meta: 'Issued Mar 2024 · Expires Mar 2027',
       },
       {
         title: 'AZ-900',
@@ -70,6 +73,7 @@ const VENDOR_GROUPS: Array<{ vendor: string; items: Cert[] }> = [
         image: '/images/certifications/microsoft-certified-fundamentals-badge.svg',
         verifyUrl:
           'https://learn.microsoft.com/api/credentials/share/en-us/NoahGallo-0907/35D3EB057EA87051?sharingId=4F1E05F935934CF2',
+        meta: 'Issued Jun 2023 · No expiry',
       },
     ],
   },
@@ -84,6 +88,7 @@ const VENDOR_GROUPS: Array<{ vendor: string; items: Cert[] }> = [
         image: '/images/certifications/cka.png',
         verifyUrl:
           'https://www.credly.com/badges/e104264a-7b4f-445f-a503-54b80aa342b0/linked_in_profile',
+        meta: 'Issued Aug 2025 · Expires Aug 2027',
       },
       {
         title: 'CKS',
@@ -92,6 +97,7 @@ const VENDOR_GROUPS: Array<{ vendor: string; items: Cert[] }> = [
         tier: 'Professional',
         image: '/images/certifications/cks.png',
         verifyUrl: 'https://www.credly.com/badges/ffd354d2-51b4-4e0d-a6f2-5db285f4dc4a/public_url',
+        meta: 'Issued Feb 2026 · Expires Feb 2028',
       },
     ],
   },
@@ -106,6 +112,7 @@ const VENDOR_GROUPS: Array<{ vendor: string; items: Cert[] }> = [
         image: '/images/certifications/rhce.png',
         verifyUrl:
           'https://www.credly.com/badges/868b69ef-f08b-47e0-b9fa-a5f5376f9bc8/linked_in_profile',
+        meta: 'Issued Jul 2025 · Expires Jul 2028',
       },
       {
         title: 'RHCSA',
@@ -115,6 +122,7 @@ const VENDOR_GROUPS: Array<{ vendor: string; items: Cert[] }> = [
         image: '/images/certifications/rhcsa.png',
         verifyUrl:
           'https://www.credly.com/badges/b917704d-9b09-435b-a266-9c3673b2a0ad/linked_in_profile',
+        meta: 'Issued Jan 2025 · Expires Jul 2028',
       },
     ],
   },
@@ -128,6 +136,7 @@ const VENDOR_GROUPS: Array<{ vendor: string; items: Cert[] }> = [
         tier: 'Specialist',
         image: '/images/certifications/foce.png',
         verifyUrl: 'https://www.credly.com/badges/a8ce1006-ab48-4a23-a32e-5c22120c2cf7/public_url',
+        meta: 'Issued Mar 2026 · Expires Mar 2028',
       },
       {
         title: 'FinOps Certified Practitioner',
@@ -136,6 +145,7 @@ const VENDOR_GROUPS: Array<{ vendor: string; items: Cert[] }> = [
         tier: 'Specialist',
         image: '/images/certifications/focp.png',
         verifyUrl: 'https://www.credly.com/badges/5a335b48-773c-4d59-97df-8539b943db94/public_url',
+        meta: 'Issued Feb 2026 · Expires Feb 2028',
       },
     ],
   },
@@ -149,6 +159,7 @@ const VENDOR_GROUPS: Array<{ vendor: string; items: Cert[] }> = [
         tier: 'Associate',
         image: '/images/certifications/gcp_ace.png',
         verifyUrl: 'https://www.credly.com/badges/cdf478b5-9dd9-4c02-82cf-ee0bddabff8b/public_url',
+        meta: 'Issued Aug 2025 · Expires Aug 2028',
       },
       {
         title: 'TOEIC Listening & Reading',
@@ -218,7 +229,7 @@ function CertCard({ cert, showVendor }: { cert: Cert; showVendor: boolean }) {
             </a>
           )}
           {cert.meta && cert.tier !== 'Course' && (
-            <span className="text-muted/70">· {cert.meta}</span>
+            <span className="text-muted">{cert.meta}</span>
           )}
         </div>
       </div>
@@ -310,7 +321,8 @@ export function CertificationsSection() {
               2 <span className="text-muted font-light">/ 5</span>
             </p>
             <p className="text-muted text-sm leading-relaxed">
-              CKA and CKS done. KCNA, KCSA, and CKAD remaining for the full set.
+              CKA and CKS done. KCNA, KCSA, and CKAD remaining. From February 15, 2027, CNCF also
+              requires CKNE.
             </p>
           </div>
         </div>

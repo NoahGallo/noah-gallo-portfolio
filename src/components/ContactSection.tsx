@@ -1,6 +1,6 @@
 /**
  * ContactSection — editorial two-column layout: left rail is a typographic
- * profile (email / location / availability) plus mono text social links;
+ * profile (email / location) plus mono text social links;
  * right column is an underline-only form that opens the user's mail client
  * via a `mailto:` link prefilled with the form contents.
  */
@@ -16,8 +16,7 @@ interface InfoRow {
 
 const INFO_ROWS: InfoRow[] = [
   { label: 'Email', value: 'gallo.noah@gmail.com', href: 'mailto:gallo.noah@gmail.com' },
-  { label: 'Location', value: 'Mersch, Luxembourg' },
-  { label: 'Availability', value: 'Open to Switzerland · Devoteam consultant' },
+  { label: 'Location', value: 'Zurich, Switzerland' },
 ]
 
 const SOCIAL_LINKS = [
@@ -65,8 +64,8 @@ export function ContactSection() {
             Let's talk.
           </h2>
           <p className="text-muted mt-4 max-w-2xl">
-            Open to senior cloud / platform engineering roles in Switzerland, and to short
-            consulting conversations. The fastest reply is over email.
+            Questions about Azure, Kubernetes or Terraform, or just want to connect? The fastest
+            reply is over email.
           </p>
         </div>
 
@@ -166,7 +165,7 @@ export function ContactSection() {
                 required
                 rows={5}
                 className="focus-ring w-full bg-transparent border-0 border-b border-edge text-ink py-3 px-0 focus:border-accent transition-colors duration-200 resize-none placeholder:text-muted/60"
-                placeholder="Tell me about the role, the project, or just say hi."
+                placeholder="What would you like to talk about?"
               />
             </div>
 

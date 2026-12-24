@@ -16,6 +16,13 @@ const SOCIAL_LINKS = [
   { href: 'mailto:gallo.noah@gmail.com', icon: Mail, label: 'Email', external: false },
 ] as const
 
+/**
+ * CV download switch. Hidden because there is no up-to-date CV right now.
+ * To bring the button back: put the new PDF at
+ * `public/resume/noah-gallo-cv.pdf` and set this to `true`.
+ */
+const SHOW_CV_DOWNLOAD: boolean = false
+
 export function HeroSection() {
   const { ref: heroRef, isVisible } = useIntersectionObserver()
 
@@ -49,7 +56,7 @@ export function HeroSection() {
           <p
             className={revealCls('font-mono text-xs uppercase tracking-[0.2em] text-accent mb-8')}
           >
-            L3 Cloud · Platform Engineer
+            IT Consultant / Cloud &amp; DevOps Engineer
           </p>
 
           <h1
@@ -67,23 +74,25 @@ export function HeroSection() {
             className={revealCls('text-lg md:text-xl text-muted leading-relaxed max-w-xl mb-10')}
             style={{ transitionDelay: '200ms' }}
           >
-            Embedded as an L3 engineer in CFL's Cloud Native Platform team — Devoteam consultant.
-            I built the railway's mobile-app platform (CFL GO) end to end on Azure/AKS, and operate
-            the Park &amp; Ride platform Luxembourg commuters use daily. Terraform IaC, GitOps with
-            ArgoCD, Kubernetes security, FinOps.
+            Consulting on cloud platforms, DevOps and infrastructure as code at PRODYNA in Zurich.
+            Before that, I built CFL GO, the Luxembourg national railway's mobile-app platform, end
+            to end on Azure/AKS, and operated its Park &amp; Ride platform. Terraform IaC, GitOps
+            with Argo CD, Kubernetes security, FinOps.
           </p>
 
           <div
             className={revealCls('flex flex-col sm:flex-row gap-3 mb-12')}
             style={{ transitionDelay: '350ms' }}
           >
-            <button
-              onClick={downloadCV}
-              className="focus-ring border border-accent text-accent hover:bg-accent hover:text-canvas font-mono text-xs uppercase tracking-wider px-6 py-3 rounded-md transition-colors duration-200 flex items-center justify-center gap-2"
-            >
-              <Download size={16} />
-              Download CV
-            </button>
+            {SHOW_CV_DOWNLOAD && (
+              <button
+                onClick={downloadCV}
+                className="focus-ring border border-accent text-accent hover:bg-accent hover:text-canvas font-mono text-xs uppercase tracking-wider px-6 py-3 rounded-md transition-colors duration-200 flex items-center justify-center gap-2"
+              >
+                <Download size={16} />
+                Download CV
+              </button>
+            )}
             <button
               onClick={scrollToProjects}
               className="focus-ring border border-edge text-ink hover:border-accent hover:text-accent font-mono text-xs uppercase tracking-wider px-6 py-3 rounded-md transition-colors duration-200"
@@ -130,7 +139,7 @@ export function HeroSection() {
               />
             </div>
             <p className="font-mono text-[10px] uppercase tracking-[0.2em] text-muted mt-4">
-              Mersch, LU&nbsp;·&nbsp;Open to Switzerland
+              Zurich, CH
             </p>
           </div>
         </div>

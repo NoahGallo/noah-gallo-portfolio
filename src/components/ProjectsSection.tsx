@@ -27,7 +27,7 @@ const PROJECTS: Project[] = [
   {
     title: 'Portfolio Website & Infrastructure',
     description:
-      'This site. React 19 + TypeScript + Tailwind on Azure Static Web Apps, with a Python Azure Functions backend and Cosmos DB for visitor analytics.',
+      'This site. React 19 + TypeScript + Tailwind on Azure Static Web Apps, with a Python Azure Functions backend and Cosmos DB for a page-view counter.',
     technologies: ['React', 'TypeScript', 'Tailwind CSS', 'Azure Static Web Apps', 'Azure Functions', 'Cosmos DB'],
     category: 'Personal',
     githubUrl: 'https://github.com/NoahGallo/noah-gallo-portfolio',
@@ -36,18 +36,18 @@ const PROJECTS: Project[] = [
       'Modern React with TypeScript',
       'Azure Static Web Apps hosting',
       'Serverless backend architecture',
-      'Real-time visitor analytics with Cosmos DB',
+      'Page-view counter with Cosmos DB',
     ],
     detailedDescription:
-      'Modern web application showcasing cloud-native development practices. Built with React 19 and TypeScript for type safety, deployed on Azure Static Web Apps with global CDN distribution. Serverless Python backend handles visitor analytics through Azure Functions with Cosmos DB for persistent storage. Features responsive design with dark/light theme support and optimised performance.',
+      'Modern web application showcasing cloud-native development practices. Built with React 19 and TypeScript for type safety, deployed on Azure Static Web Apps with global CDN distribution. Serverless Python backend counts page views through Azure Functions with Cosmos DB for persistent storage. Features responsive design with dark/light theme support and optimised performance.',
     technicalDetails: [
       '⚡ React 19 with TypeScript and Tailwind CSS styling framework',
       '☁️ Azure Static Web Apps deployment with global CDN',
       '🔧 Serverless Azure Functions backend with Python runtime',
-      '📊 Cosmos DB for scalable visitor analytics storage',
+      '📊 Cosmos DB storage for the page-view counter',
       '🌙 Dynamic theme switching with CSS custom properties',
       '📱 Responsive design optimised for all device sizes',
-      '🔒 CORS configuration and secure API endpoints',
+      '🔒 Site and API share one domain, so the API needs no open CORS access',
     ],
   },
   {
@@ -56,8 +56,6 @@ const PROJECTS: Project[] = [
       'Comprehensive travel-planning platform with web + mobile apps, real-time collaboration, microservices on Google Cloud, and automated DevOps.',
     technologies: ['React', 'TypeScript', 'React Native', 'Google Cloud Platform', 'Redis', 'Terraform', 'Docker', 'GitHub Actions'],
     category: "Master's · Team",
-    githubUrl: 'https://github.com/NoahGallo/Trippify',
-    liveUrl: 'https://trippify-966751668529.europe-west9.run.app/',
     highlights: [
       'Full-stack web app (React/TypeScript) with interactive maps',
       'Mobile companion app (React Native)',

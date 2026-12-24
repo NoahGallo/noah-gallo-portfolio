@@ -1,8 +1,9 @@
 /**
  * VisitorCounter — always-visible corner tag at the bottom-right of the
  * viewport. Backed by the Python Azure Function in /api/function_app.py,
- * which atomically increments a counter in Cosmos DB and returns the new
- * value.
+ * which increments a counter in Cosmos DB in one atomic step and returns the
+ * new value. It counts page loads, not unique people, so the label says
+ * "Page views".
  *
  * Renders immediately with an em-dash placeholder so the tag is always
  * present (recognisable as part of the page chrome). If the API request
@@ -12,7 +13,7 @@
 import { useEffect, useRef, useState } from 'react'
 
 export function VisitorCounter() {
-  const [visitorCount, setVisitorCount] = useState<number | null>(null)
+  const [pageViews, setPageViews] = useState<number | null>(null)
   const [mounted, setMounted] = useState(false)
   const hasFetched = useRef(false)
 
@@ -27,7 +28,7 @@ export function VisitorCounter() {
     if (hasFetched.current) return
     hasFetched.current = true
 
-    const fetchVisitorCount = async () => {
+    const fetchPageViews = async () => {
       try {
         const isDevelopment = window.location.hostname === 'localhost'
         const apiUrl = isDevelopment
@@ -35,17 +36,18 @@ export function VisitorCounter() {
           : '/api/GetResumeCounter'
 
         const response = await fetch(apiUrl)
+        if (!response.ok) throw new Error(`Counter API returned ${response.status}`)
         const data = (await response.json()) as { count?: number }
         if (typeof data.count === 'number') {
-          setVisitorCount(data.count)
+          setPageViews(data.count)
         }
       } catch (error) {
         // Decorative — fail silently and leave the placeholder in place.
-        console.error('Failed to fetch visitor count:', error)
+        console.error('Failed to fetch page-view count:', error)
       }
     }
 
-    fetchVisitorCount()
+    fetchPageViews()
   }, [])
 
   return (
@@ -55,9 +57,9 @@ export function VisitorCounter() {
       }`}
       aria-live="polite"
     >
-      <span className="text-muted">Visitors&nbsp;·&nbsp;</span>
+      <span className="text-muted">Page views&nbsp;·&nbsp;</span>
       <span className="text-accent tabular-nums">
-        {visitorCount !== null ? visitorCount.toLocaleString() : '—'}
+        {pageViews !== null ? pageViews.toLocaleString() : '—'}
       </span>
     </div>
   )
